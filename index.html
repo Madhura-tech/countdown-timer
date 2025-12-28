@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown Timer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>⏰ Countdown Timer</h1>
+        </header>
+        
+        <div class="input-section">
+            <div class="input-group">
+                <label for="targetDate">Target Date:</label>
+                <input type="date" id="targetDate" required>
+            </div>
+            <div class="input-group">
+                <label for="targetTime">Target Time:</label>
+                <input type="time" id="targetTime" required>
+            </div>
+            <button id="startBtn">Start Countdown</button>
+            <button id="resetBtn">Reset</button>
+        </div>
+        
+        <div class="timer-display" id="timerDisplay">
+            <div class="time-unit">
+                <span class="number" id="days">00</span>
+                <span class="label">Days</span>
+            </div>
+            <div class="time-unit">
+                <span class="number" id="hours">00</span>
+                <span class="label">Hours</span>
+            </div>
+            <div class="time-unit">
+                <span class="number" id="minutes">00</span>
+                <span class="label">Minutes</span>
+            </div>
+            <div class="time-unit">
+                <span class="number" id="seconds">00</span>
+                <span class="label">Seconds</span>
+            </div>
+        </div>
+        
+        <div class="message" id="message"></div>
+        
+        <div class="multiple-timers" id="multipleTimers">
+            <h3>Active Timers</h3>
+            <div class="timers-list" id="timersList"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
